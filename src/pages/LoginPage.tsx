@@ -39,7 +39,7 @@ export function LoginPage() {
   };
 
   return (
-    <div className="grid min-h-screen bg-[linear-gradient(180deg,_#f7f8fc_0%,_#eef2f8_100%)] p-6 lg:grid-cols-[1.05fr_0.95fr]">
+    <div className="grid min-h-screen bg-[linear-gradient(180deg,_#f7f8fc_0%,_#eef2f8_100%)] p-4 sm:p-6 lg:grid-cols-[1.05fr_0.95fr]">
       <div className="hidden flex-col justify-between rounded-[28px] border border-slate-800 bg-slate-900 p-9 text-white shadow-soft lg:flex">
         <div>
           <div className="inline-flex rounded-full bg-white/8 px-4 py-2 text-sm font-medium text-orange-200">
@@ -70,11 +70,11 @@ export function LoginPage() {
       </div>
 
       <div className="flex items-center justify-center">
-        <form onSubmit={onSubmit} className="w-full max-w-md rounded-[28px] border border-white/80 bg-white p-8 shadow-soft">
+        <form onSubmit={onSubmit} className="w-full max-w-md rounded-[24px] border border-white/80 bg-white p-5 shadow-soft sm:rounded-[28px] sm:p-8">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand">Admin Login</p>
-            <h2 className="mt-3 text-[30px] font-semibold tracking-[-0.03em] text-ink">관리자 로그인</h2>
-            <p className="mt-2 text-[15px] leading-6 text-slate-500">
+            <h2 className="mt-3 text-[26px] font-semibold tracking-[-0.03em] text-ink sm:text-[30px]">관리자 로그인</h2>
+            <p className="mt-2 text-[14px] leading-6 text-slate-500 sm:text-[15px]">
               JWT 기반 인증으로 관리자만 문의 운영 화면에 접근할 수 있습니다.
             </p>
           </div>

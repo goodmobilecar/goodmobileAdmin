@@ -7,13 +7,14 @@ export function CapitalPartnersPage() {
       title="캐피탈사 관리"
       subtitle="랜딩페이지와 개인정보처리방침에 노출되는 캐피탈사 목록을 관리합니다."
       action={
-        <button className="inline-flex h-10 items-center rounded-[16px] bg-slate-900 px-4 text-sm font-semibold text-white">
+        <button className="inline-flex h-10 w-full items-center justify-center rounded-[16px] bg-slate-900 px-4 text-sm font-semibold text-white sm:w-auto">
           캐피탈사 추가
         </button>
       }
     >
       <div className="overflow-hidden rounded-[22px] border border-line">
-        <table className="min-w-full bg-white">
+        <div className="overflow-x-auto">
+        <table className="min-w-[760px] bg-white">
           <thead className="bg-slate-50 text-left text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-400">
             <tr>
               {['순번', '캐피탈사명', '상태', '로고 경로', '관리'].map((head) => (
@@ -56,6 +57,7 @@ export function CapitalPartnersPage() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </SectionCard>
   );

@@ -8,7 +8,7 @@ export function MembersPage() {
       title="담당자 관리"
       subtitle="순번, 라이브 수신, 필수 수신 여부를 실무 흐름에 맞게 관리합니다."
       action={
-        <button className="inline-flex h-10 items-center rounded-[16px] bg-slate-900 px-4 text-sm font-semibold text-white">
+        <button className="inline-flex h-10 w-full items-center justify-center rounded-[16px] bg-slate-900 px-4 text-sm font-semibold text-white sm:w-auto">
           멤버 생성
         </button>
       }
@@ -29,7 +29,8 @@ export function MembersPage() {
       </div>
 
       <div className="overflow-hidden rounded-[22px] border border-line">
-        <table className="min-w-full bg-white">
+        <div className="overflow-x-auto">
+        <table className="min-w-[860px] bg-white">
           <thead className="bg-slate-50 text-left text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-400">
             <tr>
               {['순번', '이름', '직급', '연락처', '이메일', '필수 수신', '라이브', '관리'].map((head) => (
@@ -76,6 +77,7 @@ export function MembersPage() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </SectionCard>
   );

@@ -15,7 +15,7 @@ export function StatsPage() {
   return (
     <div className="space-y-5">
       <SectionCard title="상세 통계" subtitle="운영 판단에 필요한 핵심 수치만 우선 노출합니다.">
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
           <SummaryBox label="누적 방문자" value={totals.visitors.toLocaleString()} />
           <SummaryBox label="누적 페이지뷰" value={totals.pageviews.toLocaleString()} />
           <SummaryBox label="누적 전환" value={totals.conversions.toLocaleString()} />
@@ -33,9 +33,9 @@ export function StatsPage() {
 
 function SummaryBox({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-[20px] border border-line bg-slate-50 px-5 py-4">
+    <div className="rounded-[20px] border border-line bg-slate-50 px-4 py-4 sm:px-5">
       <p className="text-[13px] font-medium text-slate-500">{label}</p>
-      <p className="mt-3 text-[28px] font-semibold tracking-[-0.03em] text-ink">{value}</p>
+      <p className="mt-3 text-[24px] font-semibold tracking-[-0.03em] text-ink sm:text-[28px]">{value}</p>
     </div>
   );
 }

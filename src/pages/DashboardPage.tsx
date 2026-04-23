@@ -21,11 +21,11 @@ export function DashboardPage() {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">운영 대시보드</h1>
-        <p className="mt-2 text-[15px] text-slate-500">오늘 수치와 최근 30일 유입 흐름을 빠르게 확인합니다.</p>
+        <h1 className="text-[20px] font-semibold tracking-[-0.02em] text-ink sm:text-[22px]">운영 대시보드</h1>
+        <p className="mt-2 text-[14px] text-slate-500 sm:text-[15px]">오늘 수치와 최근 30일 유입 흐름을 빠르게 확인합니다.</p>
       </div>
 
-      <div className="grid gap-4 xl:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard
           label="TODAY"
           value="2026.04.24 (금)"
@@ -38,7 +38,7 @@ export function DashboardPage() {
       </div>
 
       <SectionCard title="페이지뷰 / 방문자수" subtitle="최근 30일 흐름">
-        <div className="h-[330px]">
+        <div className="h-[280px] sm:h-[330px]">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={dailyMetrics} margin={{ top: 10, right: 6, left: -16, bottom: 0 }}>
               <CartesianGrid stroke="#edf1f6" vertical={false} />
@@ -55,7 +55,7 @@ export function DashboardPage() {
 
       <div className="grid gap-5 xl:grid-cols-[1.1fr_0.9fr]">
         <SectionCard title="광고 매체별 유입수" subtitle="당근 / 메타 / 구글">
-          <div className="h-[290px]">
+          <div className="h-[260px] sm:h-[290px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={dailyMetrics} margin={{ top: 10, right: 6, left: -16, bottom: 0 }}>
                 <CartesianGrid stroke="#edf1f6" vertical={false} />

@@ -205,20 +205,20 @@ export function LeadsPage() {
 
   return (
     <>
-      <section className="rounded-[24px] border border-line bg-white px-6 py-6 shadow-soft">
-        <div className="flex items-start justify-between gap-4">
+      <section className="rounded-[20px] border border-line bg-white px-4 py-4 shadow-soft sm:rounded-[24px] sm:px-6 sm:py-6">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
           <div className="flex items-center gap-2">
-            <h2 className="text-[22px] font-semibold tracking-[-0.03em] text-ink">문의 내역 목록</h2>
+            <h2 className="text-[20px] font-semibold tracking-[-0.03em] text-ink sm:text-[22px]">문의 내역 목록</h2>
             <Info size={18} className="text-slate-400" />
           </div>
 
-          <div className="flex items-center gap-3">
-            <div className="inline-flex h-[56px] items-center rounded-[18px] border border-line px-10 text-[18px] font-semibold text-ink">
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="inline-flex h-[48px] items-center rounded-[16px] border border-line px-6 text-[16px] font-semibold text-ink sm:h-[56px] sm:rounded-[18px] sm:px-10 sm:text-[18px]">
               총 {totalCount}개
             </div>
             <button
               onClick={() => setIsCreateModalOpen(true)}
-              className="inline-flex h-[56px] items-center gap-2 rounded-[18px] border border-line px-8 text-[18px] font-semibold text-ink transition hover:bg-slate-50"
+              className="inline-flex h-[48px] items-center gap-2 rounded-[16px] border border-line px-5 text-[15px] font-semibold text-ink transition hover:bg-slate-50 sm:h-[56px] sm:rounded-[18px] sm:px-8 sm:text-[18px]"
             >
               <Plus size={20} />
               문의내역 추가
@@ -226,7 +226,7 @@ export function LeadsPage() {
           </div>
         </div>
 
-        <div className="mt-6 flex items-center gap-4">
+        <div className="mt-5 flex flex-col gap-3 lg:mt-6 lg:flex-row lg:items-center lg:gap-4">
           <label className="relative min-w-0 flex-1">
             <Search
               className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-slate-400"
@@ -239,7 +239,7 @@ export function LeadsPage() {
                 setPage(1);
               }}
               placeholder="검색어를 입력해주세요."
-              className="h-[54px] w-full rounded-[16px] border border-line bg-white pl-[60px] pr-12 text-[16px] text-ink outline-none placeholder:text-slate-400"
+              className="h-[50px] w-full rounded-[14px] border border-line bg-white pl-[54px] pr-12 text-[15px] text-ink outline-none placeholder:text-slate-400 sm:h-[54px] sm:rounded-[16px] sm:pl-[60px] sm:text-[16px]"
             />
             {query ? (
               <button
@@ -255,7 +255,7 @@ export function LeadsPage() {
             ) : null}
           </label>
 
-          <div className="flex shrink-0 items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
             <ToolbarMenu
               width="w-[136px]"
               label={inquiryTypeLabels[inquiryType]}
